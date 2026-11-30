@@ -1,2 +1,16 @@
-# dragon-nest-webgame
-A Dragon Nest style 3D webgame prototype built with Three.js
+# ⚔️ Dragon Nest WebGame Prototype
+
+一個受到《龍之谷》(Dragon Nest) 風格啟發的 3D 網頁動作遊戲原型，使用 **Three.js** 開發。
+
+## 🌟 遊戲特色
+- **神聖天堂競技場風格場景**：帶有奇幻風格的光影與地板網格。
+- **戰士職業原型**：具備金屬鎧甲、頭盔以及標誌性巨劍。
+- **即時動作互動**：
+  - 使用 `W` `A` `S` `D` 控制角色移動。
+  - 使用空白鍵 (`Space`) 觸發揮劍攻擊特效。
+  - 具有追擊玩家的敵方怪物單體。
+- **免安裝、開箱即用**：純前端網頁技術，支援主流瀏覽器。
+
+## 🚀 如何遊玩
+1. 下載或 Clone 此 Repository。
+2. 直接雙擊打開 `index.html` 檔案，或使用任何靜態網頁伺服器運行。
